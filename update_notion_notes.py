@@ -7,7 +7,7 @@ Requisiti:
 
 Uso:
   1) Crea un file .env nella root della repo (vedi README/istruzioni).
-  2) Esegui: python aggiorna_appunti_notion.py
+  2) Esegui: python update_notion_notes.py
 """
 
 import os
