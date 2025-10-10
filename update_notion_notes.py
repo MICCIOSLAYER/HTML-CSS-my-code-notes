@@ -24,7 +24,7 @@ from dotenv import load_dotenv
 # ---------------------------
 
 def load_config():
-    load_dotenv()
+    load_dotenv(encoding="utf-8")
     cfg = {
         "NOTION_TOKEN": os.getenv("NOTION_TOKEN", ""),
         "NOTION_PAGE_IDS": [pid.strip() for pid in os.getenv("NOTION_PAGE_IDS", "").split(",") if pid.strip()],
